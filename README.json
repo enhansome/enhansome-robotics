@@ -61,8 +61,8 @@
             "id": 8676812,
             "language": "C++",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-15T22:59:55Z",
-            "open_issues": 152,
+            "last_commit": "2026-12-01T21:05:01Z",
+            "open_issues": 154,
             "owner": "synthetos",
             "repo": "g2",
             "stars": 679,
@@ -151,7 +151,7 @@
             "open_issues": 56,
             "owner": "Unity-Technologies",
             "repo": "Unity-Robotics-Hub",
-            "stars": 2620,
+            "stars": 2621,
             "topics": [
               "autonomous-robots",
               "autonomy",
@@ -195,11 +195,11 @@
             "id": 54376220,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-23T20:04:36Z",
+            "last_commit": "2026-11-30T19:12:57Z",
             "open_issues": 107,
             "owner": "AtsushiSakai",
             "repo": "PythonRobotics",
-            "stars": 31001,
+            "stars": 31010,
             "topics": [
               "algorithm",
               "animation",
@@ -237,7 +237,7 @@
             "open_issues": 18,
             "owner": "mithi",
             "repo": "hexapod",
-            "stars": 802,
+            "stars": 803,
             "topics": [
               "forward-kinematics",
               "hacktoberfest",
@@ -277,11 +277,11 @@
             "id": 21872392,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T18:41:27Z",
+            "last_commit": "2026-11-30T14:46:58Z",
             "open_issues": 43,
             "owner": "josephmisiti",
             "repo": "awesome-machine-learning",
-            "stars": 74943,
+            "stars": 74947,
             "topics": []
           },
           "first_seen": "2026-08-28T15:40:53.542Z"
@@ -302,7 +302,7 @@
             "open_issues": 90,
             "owner": "ChristosChristofidis",
             "repo": "awesome-deep-learning",
-            "stars": 29248,
+            "stars": 29249,
             "topics": [
               "awesome",
               "awesome-list",
@@ -333,7 +333,7 @@
             "open_issues": 97,
             "owner": "jbhuang0604",
             "repo": "awesome-computer-vision",
-            "stars": 23671,
+            "stars": 23674,
             "topics": []
           },
           "first_seen": "2026-08-28T15:40:53.542Z"
@@ -351,10 +351,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-08-15T08:12:01Z",
-            "open_issues": 81,
+            "open_issues": 80,
             "owner": "owainlewis",
             "repo": "awesome-artificial-intelligence",
-            "stars": 16911,
+            "stars": 16915,
             "topics": [
               "ai",
               "artificial-intelligence",
@@ -387,7 +387,7 @@
             "open_issues": 47,
             "owner": "kjw0612",
             "repo": "awesome-deep-vision",
-            "stars": 11197,
+            "stars": 11199,
             "topics": []
           },
           "first_seen": "2026-08-28T15:40:53.542Z"
@@ -408,7 +408,7 @@
             "open_issues": 7,
             "owner": "aikorea",
             "repo": "awesome-rl",
-            "stars": 10057,
+            "stars": 10056,
             "topics": []
           },
           "first_seen": "2026-08-28T15:40:53.542Z"
@@ -429,7 +429,7 @@
             "open_issues": 10,
             "owner": "jslee02",
             "repo": "awesome-robotics-libraries",
-            "stars": 3125,
+            "stars": 3129,
             "topics": [
               "awesome",
               "awesome-list",
@@ -502,7 +502,7 @@
             "language": null,
             "license": null,
             "last_commit": "2026-11-10T10:51:37Z",
-            "open_issues": 0,
+            "open_issues": 1,
             "owner": "robocup-junior",
             "repo": "awesome-rcj-soccer",
             "stars": 92,
@@ -515,7 +515,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T14:29:11.541Z",
+    "last_updated": "2026-12-01T21:57:55.375Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of awesome Robotics resources",
