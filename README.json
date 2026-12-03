@@ -19,7 +19,7 @@
             "open_issues": 83,
             "owner": "openai",
             "repo": "roboschool",
-            "stars": 2165,
+            "stars": 2164,
             "topics": []
           },
           "first_seen": "2026-08-28T15:40:53.542Z"
@@ -61,8 +61,8 @@
             "id": 8676812,
             "language": "C++",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T21:05:01Z",
-            "open_issues": 154,
+            "last_commit": "2026-12-02T01:45:57Z",
+            "open_issues": 153,
             "owner": "synthetos",
             "repo": "g2",
             "stars": 679,
@@ -199,7 +199,7 @@
             "open_issues": 107,
             "owner": "AtsushiSakai",
             "repo": "PythonRobotics",
-            "stars": 31010,
+            "stars": 31019,
             "topics": [
               "algorithm",
               "animation",
@@ -281,7 +281,7 @@
             "open_issues": 43,
             "owner": "josephmisiti",
             "repo": "awesome-machine-learning",
-            "stars": 74947,
+            "stars": 74954,
             "topics": []
           },
           "first_seen": "2026-08-28T15:40:53.542Z"
@@ -299,10 +299,10 @@
             "language": null,
             "license": null,
             "last_commit": "2025-05-26T12:28:00Z",
-            "open_issues": 90,
+            "open_issues": 91,
             "owner": "ChristosChristofidis",
             "repo": "awesome-deep-learning",
-            "stars": 29249,
+            "stars": 29253,
             "topics": [
               "awesome",
               "awesome-list",
@@ -333,7 +333,7 @@
             "open_issues": 97,
             "owner": "jbhuang0604",
             "repo": "awesome-computer-vision",
-            "stars": 23674,
+            "stars": 23675,
             "topics": []
           },
           "first_seen": "2026-08-28T15:40:53.542Z"
@@ -354,7 +354,7 @@
             "open_issues": 80,
             "owner": "owainlewis",
             "repo": "awesome-artificial-intelligence",
-            "stars": 16915,
+            "stars": 16920,
             "topics": [
               "ai",
               "artificial-intelligence",
@@ -505,7 +505,7 @@
             "open_issues": 1,
             "owner": "robocup-junior",
             "repo": "awesome-rcj-soccer",
-            "stars": 92,
+            "stars": 93,
             "topics": []
           },
           "first_seen": "2026-08-28T15:40:53.542Z"
@@ -515,7 +515,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T21:57:55.375Z",
+    "last_updated": "2026-12-03T03:09:47.706Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of awesome Robotics resources",
@@ -527,7 +527,7 @@
       "open_issues": 54,
       "owner": "kiloreux",
       "repo": "awesome-robotics",
-      "stars": 7334,
+      "stars": 7339,
       "topics": [
         "robotics"
       ]

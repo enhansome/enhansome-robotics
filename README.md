@@ -1,6 +1,6 @@
 # Awesome Robotics with stars
 
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 545,958 | 🐛 102 | 📅 2026-09-02
+[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 546,622 | 🐛 102 | 📅 2026-09-02
 
 This is a list of various books, courses and other resources for robotics. It's an attempt to gather useful material in one place for everybody who wants to learn more about the field.
 
@@ -115,7 +115,7 @@ Open-source visual servoing platform library, is able to compute control laws th
 [**ROS Behavior Trees**](https://github.com/miccol/ROS-Behavior-Tree) ⭐ 367 | 🐛 2 | 🌐 C++ | 📅 2018-10-22
 Open-source library to create robot's behaviors in form of Behavior Trees running in ROS (Robot Operating System).
 
-[**g2core**](https://github.com/synthetos/g2) ⭐ 679 | 🐛 154 | 🌐 C++ | 📅 2026-12-01
+[**g2core**](https://github.com/synthetos/g2) ⭐ 679 | 🐛 153 | 🌐 C++ | 📅 2026-12-02
 Open-source motion control software for CNC and Robotics, designed to run on Arduino Due class microcontrollers.
 
 [**ur5controller**](https://github.com/roboticsleeds/ur5controller) ⭐ 32 | 🐛 0 | 🌐 Python | 📅 2020-06-22
@@ -199,7 +199,7 @@ Central repository for open-source Unity packages, tutorials, and other resource
 
 ### Misc
 
-* [PythonRobotics](https://github.com/AtsushiSakai/PythonRobotics) ⭐ 31,010 | 🐛 107 | 🌐 Python | 📅 2026-11-30 - Implementations of various robotics algorithms in python
+* [PythonRobotics](https://github.com/AtsushiSakai/PythonRobotics) ⭐ 31,019 | 🐛 107 | 🌐 Python | 📅 2026-11-30 - Implementations of various robotics algorithms in python
 * [Hexapod Robot Simulator](https://github.com/mithi/hexapod) ⭐ 803 | 🐛 18 | 🌐 JavaScript | 📅 2026-01-22 - Solve and visualize hexapod robot inverse kinematics and gaits in the web
 * [IEEE Spectrum Robotics](http://spectrum.ieee.org/robotics) robotics section of the IEEE Spectrum magazine
 * [MIT Technology Review Robotics](https://www.technologyreview.com/c/robotics/) robotics section of the MIT Technology Review magazine
@@ -215,18 +215,18 @@ Central repository for open-source Unity packages, tutorials, and other resource
 
 ### Related awesome lists
 
-* [Awesome Machine Learning](https://github.com/josephmisiti/awesome-machine-learning) ⭐ 74,947 | 🐛 43 | 🌐 Python | 📅 2026-11-30
-* [Awesome Deep Learning](https://github.com/ChristosChristofidis/awesome-deep-learning) ⭐ 29,249 | 🐛 90 | 📅 2025-05-26
-* [Awesome Computer Vision](https://github.com/jbhuang0604/awesome-computer-vision) ⭐ 23,674 | 🐛 97 | 📅 2024-05-17
-* [Awesome Artificial Intelligence](https://github.com/owainlewis/awesome-artificial-intelligence) ⭐ 16,915 | 🐛 80 | 🌐 Python | 📅 2026-08-15
+* [Awesome Machine Learning](https://github.com/josephmisiti/awesome-machine-learning) ⭐ 74,954 | 🐛 43 | 🌐 Python | 📅 2026-11-30
+* [Awesome Deep Learning](https://github.com/ChristosChristofidis/awesome-deep-learning) ⭐ 29,253 | 🐛 91 | 📅 2025-05-26
+* [Awesome Computer Vision](https://github.com/jbhuang0604/awesome-computer-vision) ⭐ 23,675 | 🐛 97 | 📅 2024-05-17
+* [Awesome Artificial Intelligence](https://github.com/owainlewis/awesome-artificial-intelligence) ⭐ 16,920 | 🐛 80 | 🌐 Python | 📅 2026-08-15
 * [Awesome Deep Vision](https://github.com/kjw0612/awesome-deep-vision) ⭐ 11,199 | 🐛 47 | 📅 2023-08-15
 * [Awesome Reinforcement Learning](https://github.com/aikorea/awesome-rl/) ⭐ 10,056 | 🐛 7 | 📅 2023-05-25
 * [Awesome Robotics Libraries](https://github.com/jslee02/awesome-robotics-libraries) ⭐ 3,129 | 🐛 10 | 🌐 Python | 📅 2026-11-30
 * [Awesome Robotics](https://github.com/ahundt/awesome-robotics) ⭐ 1,533 | 🐛 11 | 📅 2024-01-10
-* [Awesome RoboCupJunior Soccer](https://github.com/RoboCupJuniorTC/awesome-rcj-soccer) ⭐ 92 | 🐛 1 | 📅 2026-11-10
+* [Awesome RoboCupJunior Soccer](https://github.com/RoboCupJuniorTC/awesome-rcj-soccer) ⭐ 93 | 🐛 1 | 📅 2026-11-10
 * [Awesome Gazebo](https://github.com/fkromer/awesome-gazebo)
 * [Awesome ROS2](https://github.com/fkromer/awesome-ros2)
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
